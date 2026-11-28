@@ -1,6 +1,6 @@
 ---
 permalink: /
-title: "About me"
+title: "Hi, I’m Yida"
 excerpt: "About me"
 author_profile: true
 redirect_from: 
@@ -8,17 +8,21 @@ redirect_from:
   - /about.html
 ---
 
+Current projects
+======
+
+* **[The Gablaxy Store](/portfolio/gablaxy-store/)** — my Shopify store of collectible companion robots. I redesigned its theme with Claude Code, from design system to custom Liquid sections, and track every change on GitHub: [shopify-gablaxy-store-theme](https://github.com/yida-li/shopify-gablaxy-store-theme).
+* **3D printing** — getting hands-on with 3D printing and design.
+* **This site** — my portfolio and resume, maintained with Claude Code.
+
+Background
+======
+
 I'm a Computer Engineering graduate from Concordia University, based in Montreal, with nearly 4 years in production and technical support for SaaS platforms.
 
 Today I'm a Merchant Success Specialist at Telus Digital, helping enterprise e-commerce merchants solve payment, checkout, domain and theme problems. Day to day I debug Liquid theme code and REST API calls, troubleshoot DNS and SSL issues, and use Python and SQL to dig into problems and automate support work.
 
 Before that, I did production support at MyEvent and Wiley Edge, working across MySQL, Java/Spring Boot, React and email delivery systems.
-
-What I'm working on
-======
-
-* **The Gablaxy Store** — my own Shopify store, where I build and customize the theme with Claude Code.
-* **This site** — my portfolio and resume, maintained with Claude Code.
 
 Interests
 ======
