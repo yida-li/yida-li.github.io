@@ -1,4 +1,6 @@
 ---
+description: "How Yida Li redesigned The Gablaxy Store, a Shopify store of collectible robot figures, with Claude Code: design system, custom Liquid sections and GitHub history."
+og_image: "gablaxy-teaser.jpg"
 title: "The Gablaxy Store"
 excerpt: "Shopify store redesign built with Claude Code — current project<br/><img src='/images/gablaxy-teaser.jpg'>"
 collection: portfolio
@@ -8,7 +10,7 @@ order: 0
 
 *Nov 2026 – present · Personal project*
 
-[Theme repository on GitHub](https://github.com/yida-li/shopify-gablaxy-store-theme) · [Commit history](https://github.com/yida-li/shopify-gablaxy-store-theme/commits/main)
+[Visit gablaxy.com](https://gablaxy.com) · [Theme repository on GitHub](https://github.com/yida-li/shopify-gablaxy-store-theme) · [Commit history](https://github.com/yida-li/shopify-gablaxy-store-theme/commits/main)
 
 My Shopify store of collectible companion robots: small figures with very specific moods, released in numbered series. I redesigned the store's theme from Shopify's Dawn into **Mission Control**, a dark ship's console where every bot is a crew member with a file. Claude Code was my pair programmer throughout, working directly against the store through Shopify's theme and Admin API tools, with every step committed to GitHub.
 

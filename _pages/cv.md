@@ -1,4 +1,5 @@
 ---
+description: "Resume of Yida Li: Merchant Success Specialist at Telus Digital, production support at MyEvent and Wiley Edge, Computer Engineering at Concordia University."
 layout: archive
 title: "Resume"
 permalink: /cv/

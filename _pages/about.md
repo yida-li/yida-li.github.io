@@ -1,4 +1,5 @@
 ---
+description: "Yida Li: Montreal technical support and e-commerce specialist. Building The Gablaxy Store on Shopify with Claude Code and 3D printing its robot figures."
 permalink: /
 title: "Hi, I’m Yida"
 excerpt: "About me"
@@ -11,7 +12,7 @@ redirect_from:
 Current projects
 ======
 
-* **[The Gablaxy Store](/portfolio/gablaxy-store/)** — my Shopify store of collectible companion robots. I redesigned its theme with Claude Code, from design system to custom Liquid sections, and track every change on GitHub: [shopify-gablaxy-store-theme](https://github.com/yida-li/shopify-gablaxy-store-theme).
+* **[The Gablaxy Store](/portfolio/gablaxy-store/)** — my Shopify store of collectible companion robots. I redesigned its theme with Claude Code, from design system to custom Liquid sections, and track every change on GitHub: [shopify-gablaxy-store-theme](https://github.com/yida-li/shopify-gablaxy-store-theme). Visit the store at [gablaxy.com](https://gablaxy.com).
 * **3D printing** — turning the store's bots into real figures on a Prusa MK4S. The first one, [Mini Melvin](https://github.com/yida-li/shopify-gablaxy-store-theme/tree/main/3d-models/mini-melvin), is modelled in Python and printing now.
 * **This site** — my portfolio and resume, maintained with Claude Code.
 

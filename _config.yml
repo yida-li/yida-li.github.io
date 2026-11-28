@@ -7,11 +7,11 @@
 
 # Site Settings
 locale                   : "en-US"
-title                    : "About me"
+title                    : "Yida Li"
 title_separator          : "-"
 name                     : &name "Yida Li"
-description              : &description "Looking forward to making a project with you"
-url                      : https://yida-li.github.io 
+description              : &description "Yida Li: Montreal-based technical support and e-commerce specialist. Shopify theme development, Python, SQL and 3D printing. Portfolio, projects and resume."
+url                      : https://yida-li.github.io
 baseurl                  : "" # the subpath of your site, e.g. "/blog"
 repository               : "yida-li.github.io"
 teaser                   :  # filename of teaser fallback teaser image placed in /images/, .e.g. "500x300.png"
@@ -64,13 +64,18 @@ facebook:
   username               :
   app_id                 :
   publisher              :
-og_image                 :  # Open Graph/Twitter default site image
+og_image                 : "og-card.png" # Open Graph/Twitter default site image
 # For specifying social profiles
 # - https://developers.google.com/structured-data/customize/social-profiles
 social:
-  type                   : # Person or Organization (defaults to Person)
-  name                   : # If the user or organization name differs from the site's name
+  type                   : Person
+  name                   : "Yida Li"
+  job_title              : "Merchant Success Specialist"
   links: # An array of links to social media profiles
+    - "https://www.linkedin.com/in/yida-li-7877a5202/"
+    - "https://github.com/yida-li"
+    - "https://www.youtube.com/channel/UCnAZEd_Q-5JI9UX53bd5LQQ"
+    - "https://gablaxy.com"
 
 
 # Analytics
@@ -148,6 +153,38 @@ exclude:
   - package.json
   - tmp
   - vendor
+  # Template demo content: kept in the repo but not published
+  - _posts
+  - _drafts
+  - _publications
+  - _talks
+  - _pages/archive-layout-with-content.md
+  - _pages/category-archive.html
+  - _pages/collection-archive.html
+  - _pages/markdown.md
+  - _pages/non-menu-page.md
+  - _pages/page-archive.html
+  - _pages/posts.html
+  - _pages/publications.md
+  - _pages/tag-archive.html
+  - _pages/talkmap.html
+  - _pages/talks.html
+  - _pages/terms.md
+  - _pages/websites.html
+  - _pages/year-archive.html
+  - talkmap
+  - talkmap.py
+  - talkmap.ipynb
+  - markdown_generator
+  - package-lock.json
+  - _pages/teaching.html
+  - _teaching
+  - files/paper1.pdf
+  - files/paper2.pdf
+  - files/paper3.pdf
+  # Old resumes with personal contact details: not published (current resume is /cv/)
+  - files/cv.pdf
+  - files/cv2.pdf
 keep_files:
   - .git
   - .svn
@@ -178,16 +215,16 @@ kramdown:
 # Collections
 collections:
   teaching:
-    output: true
+    output: false
     permalink: /:collection/:path/
   publications:
-    output: true
+    output: false
     permalink: /:collection/:path/
   portfolio:
     output: true
     permalink: /:collection/:path/
   talks:
-    output: true
+    output: false
     permalink: /:collection/:path/
   websites:
     output: true
@@ -197,6 +234,12 @@ collections:
 
 # Defaults
 defaults:
+  # Older copies of portfolio projects: still online, but left out of the sitemap
+  - scope:
+      path: ""
+      type: websites
+    values:
+      sitemap: false
   # _posts
   - scope:
       path: ""
