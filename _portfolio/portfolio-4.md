@@ -1,28 +1,28 @@
 ---
-title: "Gaming Bots"
-excerpt: "Scripting with javascript/python <br/><img src='/images/script.png'>"
+title: "Python & JavaScript Bots"
+excerpt: "Desktop automation scripts in Python and JavaScript<br/><img src='/images/script.png'>"
 collection: portfolio
 order: 10
 ---
 
-[Github Repo](github.com/yida-li/https://github.com/yida-li/Gaming-Bots)
+*Personal project*
 
-Create a computer automation program that perform tasks to collect digital currencies from online virtual games. In order to prevent detection, implement arbitrary and randomized human like movements alongside incorporating VPN from university to avoid getting IP banned. The digital currencies are exchanged to either crypto or USD via paypal.
+[GitHub repository](https://github.com/yida-li/Gaming-Bots)
 
-oldschool runescape curreny: 952'242'242 gold
-oldschool warcraft currency: 000'000'172 gold
-Total USD exchanged: 166.33 USD
+Automation scripts that drive desktop applications on their own: reading the screen, making decisions, and controlling the mouse and keyboard to run repetitive tasks for hours without supervision. I ran several instances side by side and monitored CPU, memory and network use to keep them stable over long runs.
 
-![til](/images/y1.gif)
+**Tech:** Python, JavaScript, screen capture and image matching, mouse and keyboard automation, Linux
 
-![til2](/images/y2.gif)
+![Demo 1](/images/y1.gif)
 
-![til3](/images/y3.gif)
+![Demo 2](/images/y2.gif)
 
-![til4](/images/y4.gif)
+![Demo 3](/images/y3.gif)
 
-![til4](/images/y5.gif)
+![Demo 4](/images/y4.gif)
 
-![til4](/images/y6.gif)
+![Demo 5](/images/y5.gif)
 
-![til4](/images/mine.png)
+![Demo 6](/images/y6.gif)
+
+![Several instances running with system monitoring](/images/mine.png)
