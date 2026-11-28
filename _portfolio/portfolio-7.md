@@ -1,20 +1,24 @@
 ---
-title: "Python App Development"
-excerpt: "Python GUI with Kivy and Mobile App Integration with Buildozer<br/><img src='/images/w2.jpg'>"
+title: "Python Desktop & Mobile Apps"
+excerpt: "Python GUIs with Kivy, packaged for mobile with Buildozer<br/><img src='/images/w2.jpg'>"
 collection: portfolio
+order: 9
 ---
 
-[Github Repo](https://github.com/yida-li/Python/project8)
+*Personal project*
 
-Create executables programs in python and integration to mobile apps
+[GitHub repository](https://github.com/yida-li/Python/tree/master/project8)
 
-![til](/images/w5.png)
+Desktop programs written in Python and packaged as executables and mobile apps.
 
-![til](/images/w0.png)
+**Tech:** Python, Kivy, Buildozer
 
-![til2](/images/w4.png)
+![Screenshot 1](/images/w5.png)
 
-![til3](/images/w6.png)
+![Screenshot 2](/images/w0.png)
 
-![til4](/images/w1.jpg)
+![Screenshot 3](/images/w4.png)
 
+![Screenshot 4](/images/w6.png)
+
+![Screenshot 5](/images/w1.jpg)

@@ -2,6 +2,7 @@
 title: "Gaming Bots"
 excerpt: "Scripting with javascript/python <br/><img src='/images/script.png'>"
 collection: portfolio
+order: 10
 ---
 
 [Github Repo](github.com/yida-li/https://github.com/yida-li/Gaming-Bots)

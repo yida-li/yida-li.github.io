@@ -1,19 +1,24 @@
 ---
 title: "Computer Vision"
-excerpt: "Object detection with yolov4/yolov5 and imageAi<br/><img src='/images/v0.png'>"
+excerpt: "Object detection for the delivery robot — 2022<br/><img src='/images/v0.png'>"
 collection: portfolio
+order: 4
 ---
 
-[Github Repo](https://github.com/yida-li/Python/tree/master/project5)
+*2022 · Component of the Autonomous Delivery Robot*
 
-Integrate computer vision as a [component](https://github.com/DeliveryRobot2022) for the capstone delivery robot project
+[GitHub repository](https://github.com/yida-li/Python/tree/master/project5) · [Robot project organization](https://github.com/DeliveryRobot2022)
 
-![til](/images/v1.gif)
+Object detection and path tracking used as the vision component of the capstone delivery robot.
 
-![til](/images/v2.gif)
+**Tech:** Python, YOLOv4/YOLOv5, ImageAI, OpenCV
 
-![til2](/images/v3.gif)
+![Detection demo 1](/images/v1.gif)
 
-![til2](/images/path1phase1.gif)
+![Detection demo 2](/images/v2.gif)
 
-![til2](/images/path4phase1.gif)
+![Detection demo 3](/images/v3.gif)
+
+![Path test 1](/images/path1phase1.gif)
+
+![Path test 4](/images/path4phase1.gif)

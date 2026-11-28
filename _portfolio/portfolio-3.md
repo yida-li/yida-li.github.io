@@ -1,12 +1,14 @@
 ---
-title: "SuperHypercube-game"
-excerpt: "OpenGL 3D team game design project <br/><img src='/images/hypercube.png'>"
+title: "SuperHypercube Game"
+excerpt: "3D scoring game in C++ and OpenGL — Concordia, Summer 2021<br/><img src='/images/hypercube.png'>"
 collection: portfolio
+order: 6
 ---
 
-[Github Repo](https://github.com/yida-li/SuperHypercube-Game)
+*Summer 2021 · Concordia University, team project*
 
-Introductory Game Team Design – Sumer 2021
+[GitHub repository](https://github.com/yida-li/SuperHypercube-Game)
 
-Create a Video Game using Visual Studio,OpenGL,C++/C by manipulating shaders and vertex as well as the usage of OOP.
-Design and Implement 3D objects which interact with the user/client in order to score points
+A 3D game where players interact with objects to score points. I designed and built interactive 3D objects using shaders, vertex manipulation and object-oriented design.
+
+**Tech:** C++, OpenGL, Visual Studio

@@ -39,3 +39,17 @@
 @import "vendor/font-awesome/brands";
 @import "vendor/magnific-popup/magnific-popup";
 @import "print";
+/* Uniform portfolio cards */
+.list__item .archive__item img {
+  display: block;
+  width: 100%;
+  max-width: 560px;
+  aspect-ratio: 16 / 10;
+  object-fit: cover;
+  margin-top: 0.75em;
+  border-radius: 6px;
+  border: 1px solid #e5e5e5;
+}
+.archive .list__item {
+  margin-bottom: 2.5em;
+}

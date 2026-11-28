@@ -1,27 +1,22 @@
 ---
-title: "Morgan Stanley Hackathon Team Design Web-App"
-excerpt: "<br/><img src='/images/Digimoment.png'>"
+title: "Youth Community Forum"
+excerpt: "MERN web app for a non-profit — Morgan Stanley Code to Give, Nov 2022<br/><img src='/images/Digimoment.png'>"
 collection: portfolio
+order: 2
 ---
 
-[Repository](https://github.com/mth-1012/YouthCommunity)
+*Nov 2022 · Morgan Stanley Code to Give hackathon, team project*
 
-[PDF presentation](https://github.com/yida-li/yida-li.github.io/blob/master/files/Presentation.pdf)
+[GitHub repository](https://github.com/mth-1012/YouthCommunity) · [Presentation (PDF)](/files/Presentation.pdf)
 
-Description : This project is sponsored by Morgan Stanley's Non profit organization : Code to Give, which aims to empower youth to tackle globall issues using technology. The goal is to collaborate amongs teammembers to implement a web-application forum where users can share their ideas and issues within and outside their physical communities.
+A forum web app built in 96 hours for a non-profit that helps young people tackle global issues with technology. Users share ideas and issues within and beyond their local communities. We worked in an Extreme Programming (Agile) cycle and presented the result to stakeholders.
 
-Software Development Cycle: Extreme Programming (Agile)
+**Tech:** MongoDB, Express, React, Node.js, Postman, GitHub
 
-Tools: Discord, GitHub, Postman, PyCharm, VS Code
+![Screenshot 1](/images/ta1.png)
 
-Resources: Open-Sources, Time (96 hours)
+![Screenshot 2](/images/ta2.png)
 
-Technology: MERN-stack (MongoDB, ExpressJS, React, NodeJS)
+![Screenshot 3](/images/ta3.png)
 
-![til](/images/ta1.png)
-
-![til](/images/ta2.png)
-
-![til](/images/ta3.png)
-
-![til](/images/t4.png)
+![Screenshot 4](/images/t4.png)

@@ -1,16 +1,14 @@
 ---
 title: "Autonomous Delivery Robot"
-excerpt: "Concordia Capstone Team Design<br/><img src='/images/500x300.png'>"
+excerpt: "Sidewalk food-delivery robot — Concordia capstone, Apr 2022<br/><img src='/images/500x300.png'>"
 collection: portfolio
+order: 3
 ---
 
-[FULL PROJECT SHOWCASE](https://coen490.netlify.app/)
+*Apr 2022 · Concordia University capstone, team project*
 
-Concordia Team Design Capstone – April 2022
+[Project showcase](https://coen490.netlify.app/)
 
-Create an autonomous delivery robot that will transport delivery food from McDonald near Concordia Campus
-OpenCV, Python , Java , ArduinoIDE , full-stack, Side walk detection, Depth Estimation, GPS- localization, Computer
-Vision, Electronic Design , Motor control, Bluetooth
+An autonomous robot that delivers food orders along the sidewalk from a restaurant near Concordia's campus. It handles sidewalk detection, depth estimation, GPS localization, motor control and Bluetooth communication.
 
-
-
+**Tech:** Python, OpenCV, Java, Arduino, GPS, electronic design

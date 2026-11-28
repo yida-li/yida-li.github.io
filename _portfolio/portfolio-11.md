@@ -1,16 +1,14 @@
 ---
-title: "Dadashi Restaurant Web-App"
-excerpt: "<br/><img src='/images/dadashi.png'>"
+title: "Dadashi Restaurant Website"
+excerpt: "React website for a restaurant<br/><img src='/images/dadashi.png'>"
 collection: portfolio
+order: 5
 ---
 
-[Website hosted on netlify](https://dadashi.netlify.app/)
+*Personal project*
 
-[Website hosted on firebase](https://dada-4274c.firebaseapp.com/)
+[Live site (Netlify)](https://dadashi.netlify.app/) · [Live site (Firebase)](https://dada-4274c.firebaseapp.com/) · [GitHub repository](https://github.com/yida-li/Dadashi)
 
-[Repository](https://github.com/yida-li/Dadashi)
+A website presenting the Dadashi restaurant experience, deployed on both Netlify and Firebase.
 
-Description : The experience at Dadashi
-
-Technology : Simple React Front-End , Firebase, Netlify , Storage in the local database of the cloud service.
-
+**Tech:** React, Firebase, Netlify

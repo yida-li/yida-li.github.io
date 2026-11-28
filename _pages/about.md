@@ -1,6 +1,6 @@
 ---
 permalink: /
-title: "Introduction"
+title: "About me"
 excerpt: "About me"
 author_profile: true
 redirect_from: 
@@ -8,21 +8,29 @@ redirect_from:
   - /about.html
 ---
 
--🌱  Currently looking for like-minded people to code together
+I'm a Computer Engineering graduate from Concordia University, based in Montreal, with nearly 4 years in production and technical support for SaaS platforms.
 
--⚡  I'm interested in Cloud Computing , AR/VR , Computer Vision, Video Streaming, Graphics, Cybersecurity, Networking
+Today I'm a Merchant Success Specialist at Telus Digital, helping enterprise e-commerce merchants solve payment, checkout, domain and theme problems. Day to day I debug Liquid theme code and REST API calls, troubleshoot DNS and SSL issues, and use Python and SQL to dig into problems and automate support work.
 
--💫  I'm extremely interested in Conversational AI, Virtualization, Blockchain Technology
+Before that, I did production support at MyEvent and Wiley Edge, working across MySQL, Java/Spring Boot, React and email delivery systems.
 
--👯  [Youtube](https://www.youtube.com/channel/UCnAZEd_Q-5JI9UX53bd5LQQ)
+What I'm working on
+======
 
--📭  gabrielyidali@gmail.com
+* **The Gablaxy Store** — my own Shopify store, where I build and customize the theme with Claude Code.
+* **This site** — my portfolio and resume, maintained with Claude Code.
 
--🎓  Concordia
+Interests
+======
 
--🔭  I'm currently using
+Cloud computing, computer vision, conversational AI, e-commerce, networking and cybersecurity.
 
-<a href="https://wakatime.com"><img src="https://wakatime.com/share/@yida/b093ff7d-e18f-4b6a-ba1a-d4fca6889097.png" /></a>
+Get in touch
+======
 
+* **Email:** gabrielyidali@gmail.com
+* **LinkedIn:** [yida-li-7877a5202](https://www.linkedin.com/in/yida-li-7877a5202/)
+* **GitHub:** [yida-li](https://github.com/yida-li)
+* **YouTube:** [My channel](https://www.youtube.com/channel/UCnAZEd_Q-5JI9UX53bd5LQQ)
 
-
+See my [resume](/cv/) and [portfolio](/portfolio/) for more.
