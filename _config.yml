@@ -10,7 +10,7 @@ locale                   : "en-US"
 title                    : "Yida Li"
 title_separator          : "-"
 name                     : &name "Yida Li"
-description              : &description "Yida Li: Montreal-based technical support and e-commerce specialist. Shopify theme development, Python, SQL and 3D printing. Portfolio, projects and resume."
+description              : &description "Yida (Gabriel) Li: technical and production support in Montreal. SaaS and e-commerce, SQL, Python, Linux, APIs and DNS. Resume and projects."
 url                      : https://yida-li.github.io
 baseurl                  : "" # the subpath of your site, e.g. "/blog"
 repository               : "yida-li.github.io"
@@ -75,7 +75,6 @@ social:
     - "https://www.linkedin.com/in/yida-li-7877a5202/"
     - "https://github.com/yida-li"
     - "https://www.youtube.com/channel/UCnAZEd_Q-5JI9UX53bd5LQQ"
-    - "https://gablaxy.com"
 
 
 # Analytics
@@ -89,7 +88,7 @@ analytics:
 author:
   name             : "Yida Li"
   avatar           : "yyy.jpg"
-  bio              : "Technical support & production support · E-commerce · Python & SQL"
+  bio              : "Technical & Production Support · SaaS & E-commerce · SQL · Python · Linux · APIs · DNS"
   location         : "Montreal, QC"
   employer         : 
   pubmed           : 

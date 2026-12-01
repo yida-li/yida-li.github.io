@@ -1,7 +1,6 @@
 ---
-description: "Yida Li: Montreal technical support and e-commerce specialist. Building The Gablaxy Store on Shopify with Claude Code and 3D printing its robot figures."
+description: "Yida (Gabriel) Li: technical and production support in Montreal. SaaS and e-commerce, SQL, Python, Linux, APIs and DNS."
 permalink: /
-title: "Hi, I’m Yida"
 excerpt: "About me"
 author_profile: true
 redirect_from: 
@@ -9,21 +8,12 @@ redirect_from:
   - /about.html
 ---
 
-Current projects
+About me
 ======
 
-* **[The Gablaxy Store](/portfolio/gablaxy-store/)** — my Shopify store of collectible companion robots. I redesigned its theme with Claude Code, from design system to custom Liquid sections, and track every change on GitHub: [shopify-gablaxy-store-theme](https://github.com/yida-li/shopify-gablaxy-store-theme). Visit the store at [gablaxy.com](https://gablaxy.com).
-* **3D printing** — turning the store's bots into real figures on a Prusa MK4S. The first one, [Mini Melvin](https://github.com/yida-li/shopify-gablaxy-store-theme/tree/main/3d-models/mini-melvin), is modelled in Python and printing now.
-* **This site** — my portfolio and resume, maintained with Claude Code.
+Technical and production support professional with nearly 4 years supporting SaaS platforms, and a Computer Engineering degree from Concordia University. I troubleshoot payments, checkout, DNS/SSL, APIs and databases, escalate with clear reproduction steps, and use Python and SQL to find root causes and automate repetitive work.
 
-Background
-======
-
-I'm a Computer Engineering graduate from Concordia University, based in Montreal, with nearly 4 years in production and technical support for SaaS platforms.
-
-Today I'm a Merchant Success Specialist at Telus Digital, helping enterprise e-commerce merchants solve payment, checkout, domain and theme problems. Day to day I debug Liquid theme code and REST API calls, troubleshoot DNS and SSL issues, and use Python and SQL to dig into problems and automate support work.
-
-Before that, I did production support at MyEvent and Wiley Edge, working across MySQL, Java/Spring Boot, React and email delivery systems.
+Today I'm a Merchant Success Specialist at TELUS Digital, supporting e-commerce merchants with payment, checkout, domain and theme problems. Before that, I did production support at MyEvent and Wiley Edge, working across MySQL, Java/Spring Boot, React and email delivery systems.
 
 Interests
 ======
