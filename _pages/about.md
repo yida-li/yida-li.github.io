@@ -1,5 +1,5 @@
 ---
-description: "Yida (Gabriel) Li: technical and production support in Montreal. SaaS and e-commerce, SQL, Python, Linux, APIs and DNS."
+description: "Yida (Gabriel) Li: technical, production and application support in Montreal. SaaS and e-commerce, SQL, Python, Linux, APIs and DNS."
 permalink: /
 title: "About me"
 excerpt: "About me"
@@ -11,44 +11,46 @@ redirect_from:
   - /resume
 ---
 
-Technical and production support professional with nearly 4 years supporting SaaS platforms, and a Computer Engineering degree from Concordia University. I troubleshoot payments, checkout, DNS/SSL, APIs and databases, escalate with clear reproduction steps, and use Python and SQL to find root causes and automate repetitive work.
+Technical and production support professional with nearly 4 years in production and application support for SaaS platforms, and a Computer Engineering degree from Concordia University. I triage and resolve incidents across payments, checkout, DNS/SSL, APIs and databases, escalate following ITIL incident management practices, and use Python and SQL to find root causes and automate repetitive work.
 
 Experience
 ======
 
-**TELUS Digital — Merchant Success Specialist (Technical Support)**<br>
+**TELUS Digital — E-commerce Merchant Success Specialist**<br>
 *Oct 2025 – Present · Montreal, QC*
 
-* Support enterprise merchants on a SaaS e-commerce platform by phone, email and up to three live chats at once, covering payments, checkout, sales tax, multi-currency and theme customization.
-* Troubleshoot DNS records, SSL certificates and domain issues (OpenSRS), and diagnose payment gateway errors that block transactions.
-* Debug Liquid theme code and REST API calls to find the cause of storefront and integration problems.
-* Escalate to specialist and engineering teams with reproduction steps, technical context and business impact, so cases can be picked up without back-and-forth.
+* Provide technical support to merchants on a SaaS e-commerce platform by phone, email and up to three live chats at once, covering payments, checkout, sales tax and multi-currency.
+* Help merchants design and customize their storefronts with Liquid themes (Online Store 2.0), debugging theme code to find the cause of storefront problems.
+* Resolve Shop Pay, Checkout Extensibility, DNS, SSL and domain issues (OpenSRS), and diagnose payment gateway errors that block transactions.
+* Triage cases by severity and business impact, putting store outages and blocked checkouts first.
+* Debug GraphQL Admin API and REST API calls to find the cause of integration problems.
+* Escalate complex cases to engineering teams following ITIL incident management practices, with full reproduction steps, technical context and business impact.
 * Document every case in Zendesk and update internal knowledge base articles when fixes are missing or out of date.
 * Explain technical fixes to non-technical merchants in terms of what changes for their store and sales.
-* Pass recurring merchant issues to internal and partner teams as product feedback.
 
 **MyEvent — Production Support**<br>
 *Aug 2023 – May 2025 · Montreal, QC*
 
-* Supported clients by email, chat and phone on payment processing and financial transaction issues on a cloud SaaS platform.
-* Troubleshot MySQL, DNS and email delivery problems (Mailgun, Hornetsecurity).
-* Wrote Python scripts using the OpenAI API to automate repetitive support tasks.
+* Provided production and technical support to clients on a cloud SaaS payments platform by email, chat and phone.
+* Responded to production incidents affecting payment processing and financial transactions: triaged by severity, kept clients updated, and escalated bugs to developers with detailed reports.
+* Troubleshot MySQL, DNS and email delivery issues (Mailgun, Hornetsecurity).
+* Automated repetitive support tasks with Python scripts using the OpenAI API.
 * Kept financial reporting accurate by pulling earnings data from reports into MySQL and maintaining the exchange rate integrations.
-* Escalated bugs to developers with detailed reports and wrote knowledge base articles for common issues.
+* Wrote knowledge base articles for common issues so recurring problems could be solved faster.
 
 **Wiley Edge — Production Support**<br>
 *Jun 2022 – Jun 2023 · Montreal, QC*
 
-* Troubleshot issues in Java/Spring Boot services, REST APIs and React front ends in a SaaS environment.
-* Tested and validated software updates with teammates before release.
+* Provided production support to clients on SaaS applications, troubleshooting issues in Java/Spring Boot services, REST APIs and React front ends.
+* Validated software updates with teammates before release.
 
 Technical Skills
 ======
 
 * **Languages:** Python, SQL, JavaScript, HTML, CSS, Liquid, Java, C++
-* **Web & APIs:** REST APIs, React, Node.js, Spring Boot, Postman
+* **Web & APIs:** REST APIs, GraphQL Admin API, React, Node.js, Spring Boot, Postman
 * **Systems:** Linux, MySQL, DNS, SSL/TLS, email delivery (Mailgun, Hornetsecurity), Git/GitHub
-* **Support:** Zendesk, Beacon, Slack, ITIL incident management, knowledge base writing
+* **Support:** ITIL incident management, incident triage and escalation, root cause analysis, Zendesk, Beacon, Slack, knowledge base writing
 
 Projects
 ======
