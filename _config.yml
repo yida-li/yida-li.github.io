@@ -181,9 +181,6 @@ exclude:
   - files/paper1.pdf
   - files/paper2.pdf
   - files/paper3.pdf
-  # Old resumes with personal contact details: not published (current resume is on the home page)
-  - files/cv.pdf
-  - files/cv2.pdf
 keep_files:
   - .git
   - .svn

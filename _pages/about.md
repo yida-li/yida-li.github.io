@@ -11,6 +11,8 @@ redirect_from:
   - /resume
 ---
 
+**[📄 View or download my resume (PDF)](/files/Yida_Gabriel_Li_Resume_English.pdf)**
+
 Technical and production support professional with nearly 4 years in production and application support for SaaS platforms, and a Computer Engineering degree from Concordia University. I triage and resolve incidents across payments, checkout, DNS/SSL, APIs and databases, escalate following ITIL incident management practices, and use Python and SQL to find root causes and automate repetitive work.
 
 Experience
