@@ -40,11 +40,11 @@ Experience
 * Kept financial reporting accurate by pulling earnings data from reports into MySQL and maintaining the exchange rate integrations.
 * Wrote knowledge base articles for common issues so recurring problems could be solved faster.
 
-**Wiley Edge — Production Support**<br>
-*Jun 2022 – Jun 2023 · Montreal, QC*
+**Wiley Edge — Alumni Trainee in Product Support**<br>
+*Jun 2022 – Jun 2023 · Contract, full-time · Montreal, QC (remote)*
 
 * Provided production support to clients on SaaS applications, troubleshooting issues in Java/Spring Boot services, REST APIs and React front ends.
-* Validated software updates with teammates before release.
+* Validated software updates before release.
 
 Technical Skills
 ======
