@@ -1,5 +1,5 @@
 ---
-description: "The Gablaxy Store: a small Shopify store I run on a Shopify staff account. Custom Liquid theme on GitHub, keyboard easter eggs and a 3D-printed robot modelled in Python."
+description: "The Gablaxy Store: a small Shopify store I run as a personal project. Custom Liquid theme on GitHub, keyboard easter eggs and a 3D-printed robot modelled in Python."
 og_image: "gablaxy-teaser.jpg"
 title: "The Gablaxy Store"
 excerpt: "Personal project: a small Shopify store and its theme code<br/><img src='/images/gablaxy-teaser.jpg'>"
@@ -14,7 +14,7 @@ order: 0
 
 ## Where it came from
 
-Gablaxy runs on my **Shopify staff account** (the store is on Shopify's Staff Business plan). I set it up as a sandbox: a real store where I can try the things I deal with every day in merchant support, like themes, checkout settings, shipping zones, domains and the Admin API, without touching anyone else's shop.
+Gablaxy is a personal project. I set it up as a sandbox: a real store where I can try the things I deal with every day in merchant support, like themes, checkout settings, shipping zones, domains and the Admin API, without touching anyone else's shop.
 
 It needed something to sell, so I invented a crew of small robots, each stuck with one strong mood. Melvin is the grumpy one and he came first. Mindi worries, Zed naps, Murt is always angry. The original metal crew is "sold out" because the planet that built them, Gablaxy Prime, went offline (nobody paid the factory's electricity bill). That lore is half joke, half excuse for a store where most things can't actually be bought.
 
