@@ -88,7 +88,7 @@ I used Claude Code as a pair programmer for most of this: the theme, the Admin A
 **Tech:** Shopify (Liquid, JSON templates, Admin GraphQL API), JavaScript, three.js, CSS, Git/GitHub, Python (manifold3d, trimesh), PrusaSlicer, Prusa MK4S, PLA
 
 ### Candy Galaxy
-![The Candy Galaxy look, mocked up on the homepage hero](/images/gablaxy-candy-galaxy.webp)
+![The live homepage in the Candy Galaxy theme](/images/gablaxy-candy-home.webp)
 
 ### The first redesign, Mission Control
 ![Gablaxy homepage](/images/gablaxy-home.webp)
