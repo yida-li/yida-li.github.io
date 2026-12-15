@@ -48,6 +48,14 @@ I wanted at least one robot to be real, so I modelled Melvin in Python instead o
 
 He came off my Prusa MK4S at 7.7 cm tall in sparkly black PLA, about 18.5 g of filament and an hour of printing. He has a bit of stringing on top, which I left. He's now Plastic Melvin, the only robot in the store that actually exists. The model and print files are in the repo under [`3d-models/mini-melvin`](https://github.com/yida-li/Gablaxy/tree/main/3d-models/mini-melvin).
 
+## Star Patrol
+
+The store also has a little space shooter, [Melvin's Star Patrol](https://gablaxy.com/pages/star-patrol). Melvin picks a ride from the store's hangar (a saucer, a shuttle, a warship, a hover tank or a battle mech, each in the eight PLA colours) and flies it against space rocks, drones, gunships and mines. Every fourth wave, Gloop, the big green alien pet, shows up hungry as the boss. Each ride has its own weapon, and the mech can raise a shield.
+
+The ships aren't drawings: they're the same 3D models I print, packed into small files and drawn with three.js, with Melvin sitting in his real seat. The game reuses the files the store's Print Lab already loads, so it adds nothing to the other pages. When you lose, it links you to the real ride in the store.
+
+![Melvin's Star Patrol: picking a ride, a wave of space rocks, and Gloop the boss](/images/gablaxy-star-patrol.webp)
+
 ## How I built it
 
 I used Claude Code as a pair programmer for most of this: the theme work, the Admin API changes and the Melvin model. I decided what I wanted, reviewed every change and checked it on the live store before keeping it.
