@@ -75,7 +75,7 @@ The ships aren't drawings: they're the same 3D models I print, with Melvin sitti
 
 ## The theme
 
-The store started on Shopify's free Dawn theme. I reworked it into a dark "mission control" look, with custom Liquid sections for the crew, the Print Lab and the game, a CSS layer on top of Dawn, and product templates like a "Build your own bot" request form.
+The store started on Shopify's free Dawn theme. I first reworked it into a dark "mission control" look. Once the store became a line of PLA prints in eight colours, I changed it to "Candy Galaxy": a violet night sky with stars and planets in the same eight PLA colours, and yellow buttons. Under the colours there are custom Liquid sections for the crew, the Print Lab and the game, a CSS layer on top of Dawn, and product templates like a "Build your own bot" request form.
 
 All of the theme code lives in a GitHub repo connected through Shopify's GitHub integration. When I push a commit, the live store updates about a minute later, so the commit history is a real log of how the store changed. The 3D models live in the same repo, next to the theme.
 
@@ -87,7 +87,10 @@ I used Claude Code as a pair programmer for most of this: the theme, the Admin A
 
 **Tech:** Shopify (Liquid, JSON templates, Admin GraphQL API), JavaScript, three.js, CSS, Git/GitHub, Python (manifold3d, trimesh), PrusaSlicer, Prusa MK4S, PLA
 
-### The mission control redesign
+### Candy Galaxy
+![The Candy Galaxy look, mocked up on the homepage hero](/images/gablaxy-candy-galaxy.webp)
+
+### The first redesign, Mission Control
 ![Gablaxy homepage](/images/gablaxy-home.webp)
 
 ### Before the redesign
