@@ -14,7 +14,7 @@ order: 0
 
 ## Where it came from
 
-Gablaxy is a personal project. I set it up as a sandbox: a real store where I can try the things I deal with every day in merchant support, like themes, checkout settings, shipping zones, domains and the Admin API, without touching anyone else's shop.
+Gablaxy is a personal project that runs on a Shopify Staff Business account. I set it up as a sandbox: a real store where I can try the things I deal with every day in merchant support, like themes, checkout settings, shipping zones, domains and the Admin API, without touching anyone else's shop.
 
 It needed something to sell, so I invented a crew of small robots, each stuck with one strong mood. Melvin is the grumpy one and he came first. Mindi worries, Zed naps, Murt is always angry. The original metal crew is "sold out" because the planet that built them, Gablaxy Prime, went offline (nobody paid the factory's electricity bill). That lore is half joke, half excuse for a store where most things can't actually be bought.
 
