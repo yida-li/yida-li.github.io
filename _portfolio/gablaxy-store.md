@@ -25,13 +25,15 @@ It needed something to sell, so I invented a crew of small robots, each stuck wi
 What started as one printed Melvin is now the whole store. Everything is printed to order in Montreal on a Prusa MK4S, in eight PLA colours, and ships within Canada.
 
 * **The crew:** Melvin and the tiny Mk. II, then Marvella, Mindi, Murt, Zed and Luma (each with their own mood), Melvin Pro, Mega Melvin at 15 cm, Yida (my own bot, with glasses), and Mew and Miao, a rat robot and a sleeping cosmic cat.
-* **Pets:** Blip, a pocket-sized Pip, a big blobby Gloop, and Sprocket, a boxy robot dog.
+* **Pets:** Blip, a pocket-sized Pip, a big blobby Gloop, Sprocket, a boxy robot dog, and his blocky friends Chomp, Hopper, Tank, Waddle, Oinky and Slugger.
 * **Gear:** a Mecha Helmet, a Pilot Helmet and a Jetpack, sized for the crew's heads and backs.
-* **The Hangar:** Melvin's Saucer, the Shuttle G-01, a War Tank, the Omega Warship and the Battle Mech MX-1, plus an Escape Pod, a Moon Base, a Launch Pad, a Sleep Pod, a Repair Bay and a set of Planet Pals.
+* **The Hangar:** Melvin's Saucer, the Shuttle G-01, a War Tank, the Omega Warship, the Battle Mech MX-1 and three battle vehicles (the Hornet drone, the Fang fighter and the Stomper walker), plus an Escape Pod, a Moon Base, a Launch Pad, a Sleep Pod, a Repair Bay and a set of Planet Pals.
 
 The rides and bases all have boot pockets: two small recesses that a bot's feet press into, so it stands in the cockpit and doesn't fall over. I printed a fit test of different sizes first, and the exact size of the boot gave the best press fit, so every ride uses it.
 
-![The PLA crew and pets together](/images/gablaxy-pla-crew.jpg)
+![3D render of every model in the store: the crew, pets, helmets, rides and bases](/images/gablaxy-pla-lineup.jpg)
+
+*3D render of the whole lineup, 39 models.*
 
 ![Real prints: Melvin and Marvella in helmets in the pink Shuttle, and Yida standing in the Sleep Pod](/images/gablaxy-pla-gear.jpg)
 
@@ -45,17 +47,20 @@ The scripts also check the designs before anything gets printed:
 
 * **No supports:** every overhang gets a 45° slope under it, and the script measures what's left that is steeper than that.
 * **It fits:** each ride is tested against the real models of the bots and helmets. The script works out where each bot stands and reports any overlap, so I know which bots fit in which cockpit before I print it.
+* **Nothing starts in mid-air:** a layer check slices each file every 0.15 mm, the way the printer does, and flags any part that would begin with nothing under it.
 * **It fits the printer:** a size check makes sure every file is at print size and inside the MK4S's 25 × 21 × 22 cm build area.
 
-The Battle Mech MX-1 shows all three. At 25 cm it's taller than the printer, so it's split into legs, a body and a head that push together on pegs. The cockpit has a slot for a black armour shield with a visor slit, or a clear window. When I found the helmets didn't fit inside, I made the cockpit taller and deeper until both helmets cleared it.
+The Battle Mech MX-1 shows all of them. At 25 cm it's taller than the printer, so it's split into pieces that press together on pegs and pins. The cockpit has a slot for a black armour shield with a visor slit, or a clear window. When I found the helmets didn't fit inside, I made the cockpit taller and deeper until both helmets cleared it.
 
-![3D renders of the Battle Mech MX-1: Melvin in the Mecha Helmet behind the black shield, and the three pieces pulled apart](/images/gablaxy-mech.jpg)
+The first body print failed: the fists, the arm shield and the back thrusters started in mid-air and came out as spaghetti. The overhang check had only looked at slopes, so I wrote the layer check, made the arms separate pieces that pin onto the shoulders, and tightened the pegs to an exact-size press fit after the first legs felt loose. The second print came out clean.
 
-*3D renders of the Battle Mech MX-1. Not printed yet.*
+![Real teal PLA print of the Battle Mech MX-1 with a pink Yida in the open cockpit, and looking out through the black shield's visor](/images/gablaxy-mech.jpg)
+
+*Real prints: the teal MX-1 with Yida in the cockpit, and behind the black shield.*
 
 ## Printing it
 
-Most of the crew, both helmets, the Saucer, the Shuttle and the Sleep Pod have come off the printer. The big pieces (the War Tank, the Omega Warship, the Battle Mech and the Moon Base) are designed and in the store but not printed yet. The store is honest about that: their pictures are labelled as 3D renders, and print times and grams are marked as estimates until I've printed one.
+Most of the crew, Sprocket, both helmets, the Saucer, the Shuttle, the Sleep Pod and the Battle Mech MX-1 have come off the printer. The other big pieces (the War Tank, the Omega Warship, the Moon Base and the battle vehicles) are designed and in the store but not printed yet. The store is honest about that: their pictures are labelled as 3D renders, and print times and grams are marked as estimates until I've printed one.
 
 ## Print Lab
 
